@@ -4,7 +4,9 @@
 // For parse-error use expected: 'ERROR'.
 // Pentru operația parse-error, folosiți expected: 'ERROR'.
 globalThis.CustomTests = [
-  {label: 'Example / Exemplu: binary 255', input: 255, operation: 'binary', expected: '11111111'}
-  // Add a comma after the preceding object before adding another object.
-  // Înainte de a adăuga un obiect nou, puneți o virgulă după obiectul precedent.
+  {label: 'Example / Exemplu: binary 255', input: 255, operation: 'binary', expected: '11111111'},
+  {label: 'S06 boundary: signed 128', input: 128, operation: 'signed', expected: -128},
+  {label: 'Even data-one count', input: 3, operation: 'parity-even', expected: 0},
+  {label: 'Odd data-one count', input: 7, operation: 'parity-even', expected: 1},
+  {label: 'Reject 256', input: '256', operation: 'parse-error', expected: 'ERROR'}
 ];
