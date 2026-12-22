@@ -44,15 +44,16 @@
 
   function parityBit8(u, mode) {
     validateByte(u);
+    const ones = countOnes8(u);
     if (mode !== 'even' && mode !== 'odd') throw new Error('INVALID_PARITY_MODE');
     // Helper supplied / Funcție auxiliară deja implementată: countOnes8(u).
     if (mode === 'even') {
       // S07 A TODO: return the even-parity bit / returnați bitul pentru paritate pară.
-      return null;
+      return ones % 2 === 0 ? 0 : 1;
     }
     if (mode === 'odd') {
       // S07 B TODO: return the odd-parity bit / returnați bitul pentru paritate impară.
-      return null;
+      return ones % 2 === 0 ? 1 : 0;
     }
   }
 
