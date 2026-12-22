@@ -27,7 +27,7 @@
     validateByte(u);
     // S05 TODO: exact two uppercase hexadecimal characters. Example: 5 -> '05'.
     // S05 TODO: Returnați exact două caractere hexazecimale, cu litere majuscule. Exemplu: 5 -> '05'.
-    return null;
+    return u.toString(16).toUpperCase().padStart(2,"0");
   }
 
   function asSigned8(u) {
