@@ -34,7 +34,7 @@
     validateByte(u);
     // S06: known teaching defect. Investigate it with boundary tests.
     // S06: Eroare introdusă în scop didactic. Investigați-o prin teste la valorile de la limitele intervalelor.
-    return u > 128 ? u - 256 : u;
+    return u >= 128 ? u - 256 : u;
   }
 
   function countOnes8(u) {
