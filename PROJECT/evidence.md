@@ -7,28 +7,28 @@ Keep your prediction before the test and your conclusion afterwards, even if the
 
 ## RO · S05
 
-- Predicția mea înaintea rulării testului (intrare → rezultat așteptat): Clar am aplicat rezolvarea corecta.. nu exista nicio alta varianta.
-- Rezultatul observat și comparația cu predicția: Predictia mea a fost corecta.
-- Ce am modificat în lab.js și de ce: Am returnat in metoda toHex8 un format hexazecimal in uppercase cu un safeguard(adaug 0 la inceput) in cazul in care in urma conversiei apare un singur caracter.
-- Confirmarea că modificarea apare în repository-ul meu după push: da
+- Predicția mea înaintea rulării testului (intrare → rezultat așteptat):
+- Rezultatul observat și comparația cu predicția:
+- Ce am modificat în lab.js și de ce:
+- Confirmarea că modificarea apare în repository-ul meu după push: 
 
 ### Informații necesare pentru reluarea lucrului
 
-- Adresa repository-ului meu (URL): https://github.com/Luca4302/BTI.git
-- Folderul de pe calculator în care lucrez: BTI
-- Etapa încheiată și ramura folosită: ?
+- Adresa repository-ului meu (URL): 
+- Folderul de pe calculator în care lucrez: 
+- Etapa încheiată și ramura folosită: 
 - Prima verificare pe care o voi face la următorul seminar: 
 
 ## RO · S06
 
-- Problema observată (intrare / rezultat așteptat / rezultat obținut): Nu este aplicata corect teoria in privinta conversiei cu complementul lui 2.
-- Ipoteza mea înainte de a consulta Gemini: Trebuie modificata functia care converteste numerele in functie de 128.
-- Resursa consultată: Gemini / răspunsul didactic de rezervă: Gemini
-- O afirmație precisă din răspunsul consultat: Funcția este deja implementată, dar are un bug introdus intenționat la un caz-limită.
-- Rezultatul pe care îl prezice această afirmație pentru testul ales: Cazul limita 128 nu este implementat corect.
+- Problema observată (intrare / rezultat așteptat / rezultat obținut): 
+- Ipoteza mea înainte de a consulta Gemini: 
+- Resursa consultată: Gemini / răspunsul didactic de rezervă: 
+- O afirmație precisă din răspunsul consultat: 
+- Rezultatul pe care îl prezice această afirmație pentru testul ales:
 - Testul (intrare / rezultat așteptat / rezultat obținut), înainte și după remediere, dacă este relevant:
-- Concluzia mea: ce susțin rezultatele și ce nu pot demonstra: 128 era tratat gresit.
-- Adresa sesizării (issue): https://github.com/Luca4302/BTI/issues/1
+- Concluzia mea: 
+- Adresa sesizării (issue): 
 - Adresa cererii de modificare (pull request):?
 - Confirmarea că am integrat PR-ul, am revenit pe ramura main și am actualizat copia locală prin pull:
 - Prima verificare pe care o voi face în S07:
