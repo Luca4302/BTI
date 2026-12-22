@@ -70,7 +70,7 @@ Salvați aceste însemnări înainte de commitul final. După ultimul push, veri
 - Test (input / expected / observed), before and after the fix if relevant: Before fix: 128 / -128 / 128 (Failed, 255/256). After fix: 128 / -128 / -128 (Passed, 256/256).
 - My conclusion: what the results support and what they do not prove: The results support that 128 was mishandled due to the strict comparison and confirm all 256 values in [0, 255] now pass for asSigned8. 
 - Issue URL: https://github.com/Luca4302/BTI/issues/1
-- Pull request URL: [LINK_PR]
+- Pull request URL: https://github.com/Luca4302/BTI/pull/2
 - Confirmation: I merged the PR, switched to main and pulled:Yes, I merged the PR into main, switched back to main, and updated my local copy with pull.
 - First check in S07: Open PROJECT/tests.html on stage S07. Parity with my assigned variant and check git status to confirm a clean working tree.
 
