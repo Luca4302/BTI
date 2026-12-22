@@ -76,7 +76,7 @@ Salvați aceste însemnări înainte de commitul final. După ultimul push, veri
 
 ## EN-GB · S07
 
-- Assigned variant: A (even) / B (odd):
+- Assigned variant: A (even) / B (odd): Variant A – Even parity (no variant was explicitly assigned to the group prior to submission, variant B is also implemented in lab.js)
 - Test 1, input 3 (two 1 bits): expected / observed result: [If A: 0 / 0 | If B: 1 / 1]
 - Test 2, input 7 (three 1 bits): expected / observed result: [If A: 1 / 1 | If B: 0 / 0]
 - Test 3, invalid input 256: expected / observed result: ERROR / ERROR
